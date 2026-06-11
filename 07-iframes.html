@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Iframe</title>
+</head>
+
+<body>
+    <!-- Inline Frame quer dizer imbutido -->
+    <!-- Entidade (Representar e não confundir com algum outro elemento e ele tem dentro da nossa documentação, serve para não estragar o nosso html)-->
+    <h1>Conhecendo elementos Iframe</h1>
+
+    <p>
+        O elemento <code>&lt;iframe&gt;</code> permite incorporar outra página <strong>HTML</strong> dentro da página
+        atual.
+    </p>
+
+    <h2>Criando iframe do YouTube</h2>
+
+    <iframe width="450" height="250" src="https://www.youtube.com/embed/Y-Ff6-gvvp4?si=DArptLgs0h46KVNC"
+        title="Vídeo passo a passo aplicação unha em gel." frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+    </iframe>
+
+    <hr>
+    <h2> Adicionando um frame do maps</h2>
+    <h2>Style-'color: crismson;</h2>
+
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117091.33614732296!2d-46.9968293202526!3d-23.49275407259298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf038611219613%3A0x35d2f177a62d4b41!2sCobasi%20Alphaville%20Rio%20Negro%20-%20Barueri!5e0!3m2!1spt-BR!2sbr!4v1780966702918!5m2!1spt-BR!2sbr"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <hr>
+
+    <h2>
+        Exemplo de página interna
+    </h2>
+
+    <iframe src="04-img.html" frameborder="0" width="600" height="450"></iframe>
+
+
+    <hr>
+    <h2>
+        Galeria de imagens com iframe
+    </h2>
+
+    <iframe src="assets/ChatGPT Image 9 de jun. de 2026, 11_30_30.png" frameborder="0" width="600" height="400" name="meuframe"></iframe>></iframe>
+
+    <a href="assets/dinossauro-desktop.jpg" target="meuframe" width="300" height="300">Imagem 1</a>
+
+    <a href="assets/ChatGPT Image 9 de jun. de 2026, 11_30_30.png" target="meuframe" width="300" height="300">Imagem 2</a>
+
+</body>
+
+</html>

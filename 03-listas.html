@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo listas HTML</title>
+</head>
+<body>
+
+    <h1>Entendendo as listas do HTML</h1>
+
+    <p>
+        As listas no HTML servem para organizar
+        <strong>informações relacionadas</strong>
+        de forma estruturada e <em>semântica</em>.
+    </p>
+
+    <p>
+        Os elementos <strong>LI (List Item)</strong> representam os itens da lista.
+        As listas não possuem limite de itens.
+    </p>
+
+    <hr>
+
+    <h2>Ordered List - OL</h2>
+
+    <p>
+        O elemento OL serve para criar uma lista ordenada, ou seja,
+        com ordem ou importância.
+    </p>
+
+    <p>Normalmente aparece numerada.</p>
+
+    <h3>Lista de compras</h3>
+
+    <ol type="1" start="8" reversed>
+        <li>Banana</li>
+        <li>Maçã</li>
+        <li>Mamão</li>
+        <li>Uva</li>
+    </ol>
+
+    <!-- O type serve para mudar o estilo da contagem -->
+    <!-- O start serve para iniciar a contagem em um número específico -->
+    <!-- O reversed inverte a ordem da contagem -->
+
+    <ol>
+        <li>Banana</li>
+        <li>Maçã</li>
+        <li>Mamão</li>
+        <li>Uva</li>
+    </ol>
+
+    <hr>
+
+    <h2>Unordered List - UL</h2>
+
+    <p>
+        Serve para criar listas sem ordem específica.
+        Normalmente aparecem com marcadores (bullets).
+    </p>
+
+    <h3>Exemplo rápido</h3>
+
+    <ul>
+        <li>Amor</li>
+        <li>Estudar</li>
+        <li>Lavar louça</li>
+    </ul>
+
+    <h3>Curiosidade importante</h3>
+
+    <p>Você pode colocar listas dentro de outras listas.</p>
+
+    <h4>Exemplo de listas dentro de listas</h4>
+
+    <ol>
+        <li>
+            Front-end
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+        </li>
+
+        <li>
+            Back-end
+            <ul>
+                <li>Node.js</li>
+                <li>PHP</li>
+                <li>Java</li>
+            </ul>
+        </li>
+    </ol>
+
+    <h4>Exemplo 2</h4>
+
+    <ol>
+        <li>
+            Comprar ingredientes
+            <ul>
+                <li>Farinha</li>
+                <li>Ovos</li>
+                <li>Leite</li>
+            </ul>
+        </li>
+
+        <li>
+            Comprar frutas
+            <ol>
+                <li>Banana</li>
+                <li>Maçã</li>
+            </ol>
+        </li>
+    </ol>
+
+    <hr>
+
+    <h2>Description List - DL</h2>
+
+    <p>
+        O elemento DL é usado para criar uma
+        <strong>lista de definição</strong> no HTML.
+    </p>
+
+    <h3>Exemplo de aplicação</h3>
+
+    <!-- Criando a lista de definição -->
+    <dl>
+
+        <!-- Description Term -->
+        <dt>HTML</dt>
+        <dd>Linguagem usada para estruturar páginas web.</dd>
+
+        <!-- Description Details -->
+        <dt>CSS</dt>
+        <dd>Linguagem utilizada para estilizar páginas web.</dd>
+
+        <dt>JavaScript</dt>
+        <dd>Linguagem utilizada para adicionar interatividade às páginas.</dd>
+
+    </dl>
+
+</body>
+</html>

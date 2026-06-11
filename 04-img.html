@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Imagens</title>
+</head>
+
+<body>
+
+    <h1>Conhecendo o elemento de imagem</h1>
+    <hr>
+
+    <h2>Sobre as imagens</h2>
+
+    <p>
+        Trabalhar com imagens no
+        <abbr title="HyperText Markup Language">HTML</abbr>
+        envolve muito mais do que apenas colocar uma foto na página.
+    </p>
+
+    <p>
+        Existem várias formas, técnicas e recursos para exibir, organizar e adaptar imagens para diferentes dispositivos.
+    </p>
+
+    <h3>Formatos mais comuns de imagens</h3>
+
+    <ul>
+        <li><strong>JPEG/JPG</strong>: Fotos e imagens compactadas.</li>
+        <li><strong>PNG</strong>: Suporta transparência.</li>
+        <li><strong>WebP</strong>: Formato moderno, leve e com suporte à transparência.</li>
+        <li><strong>GIF</strong>: Utilizado para animações simples.</li>
+        <li><strong>AVIF</strong>: Excelente qualidade com tamanho reduzido.</li>
+    </ul>
+
+    <hr>
+
+    <h2>Sobre o elemento img</h2>
+
+    <p>
+        A forma mais comum de inserir imagens em HTML é utilizando a tag
+        <code>&lt;img&gt;</code>.
+    </p>
+
+    <h3>Exemplo prático</h3>
+
+    <h4>Trabalhando com links externos</h4>
+
+    <!-- URL de uma imagem hospedada na internet -->
+
+    <img
+        src="https://images.unsplash.com/photo-1741705877378-124c4c259e30?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        alt="Paisagem natural"
+    >
+
+    <p>
+        <strong>SRC (Source/Fonte)</strong> é o atributo responsável por indicar o caminho da imagem, ou seja, onde ela está localizada.
+    </p>
+
+    <!-- O atributo src contém a URL ou o caminho do arquivo da imagem que será exibida na página. -->
+
+    <hr>
+
+    <h4>Trabalhando com imagens locais</h4>
+
+    <img
+        src="assets/img/04-img-praia.jpg"
+        alt="Praia com água cristalina e coqueiros"
+    >
+    
+
+    <p>
+        <strong>ALT (Texto Alternativo)</strong> é um texto exibido caso a imagem não carregue corretamente.
+    </p>
+
+    <p>
+        O atributo <code>alt</code> é <strong>muito importante</strong> pelos seguintes motivos:
+    </p>
+
+    <ul>
+        <li>Acessibilidade</li>
+        <li>Compatibilidade com leitores de tela</li>
+        <li>Otimização para mecanismos de busca (SEO)</li>
+        <li>Exibição de texto alternativo em caso de falha no carregamento da imagem</li>
+    </ul>
+
+    <hr>
+    <h4>Ajustando o tamanho das imagens</h4>
+
+    <img src="https://images.unsplash.com/photo-1773332598413-a6d5279d1ae8?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Trabalhando com dados, uma pessoa sentada na mesa utilizando o notebook para trabalho"
+    height="300"   width="350">
+
+    <p>
+        <strong>HEIGHT</strong> - O atributo Height serve para ajustar o tamanho da altura da imagem.
+    </p>
+
+    <p>
+        <strong>WIDTH</strong> - O atributo width serve para ajustar o tamanho da largura da imagem.
+    </p>
+
+    <!--  Os pixels (px) são uma unidade de medida usada para definir tamanhos e espaçamentos na interface. -->
+
+    <hr>
+
+    <h2>
+    Trabalhando com imagens responsivas.
+    </h2>
+
+    <p>
+        O <code>picture</code> é um elemento do HTML usado para imagens <em>responsivas e adaptativas.</em>
+    </p>
+
+    <p>
+        Essa tag, permite o seguinte:
+    </p>
+
+    <ul>
+        <li>Trocar a imagem conforme o <em>tamanho da tela.</em></li>
+        <li>Melhorar a perfomance</li>
+        <li>Carregar imagens diferentes para mobile, tablet e desktop.</li>
+    </ul>
+
+  
+    <picture>
+        <source srcset="assets/dinossauro-mobile.jpg" media="(max-width:600px)" type="image/jpg">
+        <source srcset="assets/dinossauro-tablet.jpg" media="(max-width: 800px)" type="image/jpg"> 
+
+        <!-- Img como falback - O falback é basicamente um plano B, ou seja, algo que entra em ação quando a opção principal não funciona -->
+
+        <img src="assets/dinossauro-desktop.jpg" alt="urso de pelucia dinossauro deitado na cama de lençol branco" height="1024" width="1024">
+    </picture>
+
+
+    <p>
+        Srcset - Serve para oferecer multiplas versões de uma mídia e deixar o navegador escolher a mais adequada conforme tamanho da dela, formato suportado, largura disponivel e perfomance.
+    </p>
+
+</body>
+</html>
